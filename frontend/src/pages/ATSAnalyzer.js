@@ -84,11 +84,11 @@ const ATSAnalyzer = () => {
   const COLORS = ['#3B82F6', '#60A5FA', '#93C5FD', '#DBEAFE'];
 
   return (
-    <div className=\"min-h-screen bg-gradient-to-br from-blue-50 to-white py-12\" data-testid=\"ats-analyzer-page\">
-      <div className=\"container mx-auto px-4 max-w-7xl\">
-        <div className=\"mb-8\">
-          <h1 className=\"text-4xl font-bold text-foreground mb-2\">ATS Analyzer & Resume Builder</h1>
-          <p className=\"text-muted-foreground\">Get AI-powered insights and optimize your resume for specific jobs</p>
+    <div className="min-h-screen bg-gradient-to-br from-blue-50 to-white py-12" data-testid="ats-analyzer-page">
+      <div className="container mx-auto px-4 max-w-7xl">
+        <div className="mb-8">
+          <h1 className="text-4xl font-bold text-foreground mb-2">ATS Analyzer &amp; Resume Builder</h1>
+          <p className="text-muted-foreground">Get AI-powered insights and optimize your resume for specific jobs</p>
         </div>
 
         {!analysis ? (
